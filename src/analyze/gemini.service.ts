@@ -57,11 +57,16 @@ Analyze the following resume and return ONLY valid JSON matching this exact shap
     "formatting": <number 0-100, structure, consistency, readability>
   },
   "tips": [
-    { "icon": "💡", "text": "<specific, actionable tip>" },
-    { "icon": "🔑", "text": "<specific, actionable tip>" },
-    { "icon": "✅", "text": "<a genuine strength to acknowledge>" }
+    { "icon": "bulb", "text": "<specific, actionable tip>" },
+    { "icon": "key", "text": "<specific, actionable tip>" },
+    { "icon": "check", "text": "<a genuine strength to acknowledge>" }
   ]
 }
+
+For the "icon" field, use exactly:
+- "bulb" for actionable tips or areas of improvement
+- "key" for tips related to keywords, skills, or job alignment
+- "check" for strengths or achievements
 
 Give exactly 3-5 tips. Be specific and reference actual content from the resume, not generic advice.
 
